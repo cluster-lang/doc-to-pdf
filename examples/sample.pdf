@@ -1,0 +1,354 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [8 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+7 0 obj
+<< /Producer (cluster-pdf 1.0 - Pure Cluster) /Title (Cluster-PDF: Pure Native Document Engine) /Author (Mohammad Zaid) >>
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 9704 >>
+stream
+0.078 0.110 0.165 rg
+BT /F2 22 Tf 54 766 Td (Cluster-PDF:) Tj ET
+BT /F2 22 Tf 201 766 Td (Pure) Tj ET
+BT /F2 22 Tf 257 766 Td (Native) Tj ET
+BT /F2 22 Tf 331 766 Td (Document) Tj ET
+BT /F2 22 Tf 444 766 Td (Engine) Tj ET
+0.353 0.384 0.439 rg
+BT /F3 12 Tf 54 749 Td (Zero-dependency) Tj ET
+BT /F3 12 Tf 149 749 Td (.cld,) Tj ET
+BT /F3 12 Tf 174 749 Td (Markdown,) Tj ET
+BT /F3 12 Tf 236 749 Td (and) Tj ET
+BT /F3 12 Tf 258 749 Td (HTML) Tj ET
+BT /F3 12 Tf 296 749 Td (to) Tj ET
+BT /F3 12 Tf 309 749 Td (PDF) Tj ET
+BT /F3 12 Tf 337 749 Td (conversion) Tj ET
+0.431 0.463 0.510 rg
+BT /F1 10 Tf 54 734 Td (Mohammad) Tj ET
+BT /F1 10 Tf 108 734 Td (Zaid) Tj ET
+BT /F1 10 Tf 130 734 Td (|) Tj ET
+BT /F1 10 Tf 138 734 Td (2026-12-18) Tj ET
+0.235 0.392 0.667 RG
+1.2 w 54 725 m 541 725 l S
+0.078 0.110 0.165 rg
+BT /F2 20 Tf 54 685 Td (Overview) Tj ET
+0.824 0.847 0.886 RG
+0.6 w 54 681 m 541 681 l S
+0.125 0.141 0.173 rg
+0.941 0.949 0.961 rg
+52 658 76 14 re f
+0.706 0.157 0.275 rg
+BT /F4 11 Tf 54 660 Td (cluster-pdf) Tj ET
+0.125 0.141 0.173 rg
+BT /F1 11 Tf 130 660 Td (is) Tj ET
+BT /F1 11 Tf 141 660 Td (a) Tj ET
+BT /F1 11 Tf 150 660 Td (standalone,) Tj ET
+BT /F2 11 Tf 208 660 Td (zero-dependency) Tj ET
+BT /F1 11 Tf 304 660 Td (PDF) Tj ET
+BT /F1 11 Tf 329 660 Td (generator) Tj ET
+BT /F1 11 Tf 377 660 Td (written) Tj ET
+BT /F1 11 Tf 414 660 Td (in) Tj ET
+BT /F2 11 Tf 425 660 Td (100%) Tj ET
+BT /F2 11 Tf 452 660 Td (pure) Tj ET
+BT /F2 11 Tf 479 660 Td (Cluster) Tj ET
+BT /F1 11 Tf 520 660 Td (.) Tj ET
+BT /F1 11 Tf 526 660 Td (It) Tj ET
+0.125 0.141 0.173 rg
+BT /F1 11 Tf 54 644 Td (compiles) Tj ET
+BT /F1 11 Tf 100 644 Td (to) Tj ET
+BT /F1 11 Tf 112 644 Td (a) Tj ET
+BT /F1 11 Tf 121 644 Td (single) Tj ET
+BT /F1 11 Tf 152 644 Td (native) Tj ET
+BT /F1 11 Tf 185 644 Td (binary) Tj ET
+BT /F1 11 Tf 217 644 Td (with) Tj ET
+BT /F1 11 Tf 241 644 Td (~0) Tj ET
+BT /F1 11 Tf 255 644 Td (ms) Tj ET
+BT /F1 11 Tf 273 644 Td (cold) Tj ET
+BT /F1 11 Tf 296 644 Td (start) Tj ET
+BT /F1 11 Tf 321 644 Td (and) Tj ET
+BT /F1 11 Tf 341 644 Td (requires) Tj ET
+BT /F3 11 Tf 383 644 Td (no) Tj ET
+BT /F1 11 Tf 397 644 Td (Chromium,) Tj ET
+BT /F1 11 Tf 452 644 Td (Puppeteer,) Tj ET
+0.125 0.141 0.173 rg
+BT /F1 11 Tf 54 628 Td (Python,) Tj ET
+BT /F1 11 Tf 94 628 Td (or) Tj ET
+BT /F1 11 Tf 106 628 Td (LaTeX) Tj ET
+BT /F1 11 Tf 143 628 Td (installation.) Tj ET
+0.294 0.333 0.392 rg
+BT /F3 11 Tf 68 606 Td (note) Tj ET
+BT /F3 11 Tf 92 606 Td (Built) Tj ET
+BT /F3 11 Tf 117 606 Td (for) Tj ET
+BT /F3 11 Tf 133 606 Td (CMS) Tj ET
+BT /F3 11 Tf 160 606 Td (pipelines,) Tj ET
+BT /F3 11 Tf 208 606 Td (invoice) Tj ET
+BT /F3 11 Tf 245 606 Td (generation,) Tj ET
+BT /F3 11 Tf 301 606 Td (automated) Tj ET
+BT /F3 11 Tf 355 606 Td (reports,) Tj ET
+BT /F3 11 Tf 395 606 Td (and) Tj ET
+BT /F3 11 Tf 415 606 Td (open-access) Tj ET
+BT /F3 11 Tf 479 606 Td (research) Tj ET
+0.294 0.333 0.392 rg
+BT /F3 11 Tf 68 590 Td (publishing) Tj ET
+BT /F3 11 Tf 119 590 Td (\() Tj ET
+BT /F3 11 Tf 126 590 Td (cluster-ssg) Tj ET
+BT /F3 11 Tf 183 590 Td (/) Tj ET
+BT /F3 11 Tf 191 590 Td (xk-research-paper) Tj ET
+BT /F3 11 Tf 281 590 Td (\).) Tj ET
+0.314 0.471 0.745 RG
+2.4 w 58 615 m 58 589 l S
+0.118 0.165 0.243 rg
+BT /F2 16 Tf 54 557 Td (Key) Tj ET
+BT /F2 16 Tf 89 557 Td (Capabilities) Tj ET
+0.235 0.392 0.667 rg
+BT /F2 11 Tf 62 537 Td (*) Tj ET
+0.125 0.141 0.173 rg
+BT /F1 11 Tf 74 537 Td (Supports) Tj ET
+0.941 0.949 0.961 rg
+118 535 30 14 re f
+0.706 0.157 0.275 rg
+BT /F4 11 Tf 120 537 Td (.cld) Tj ET
+0.125 0.141 0.173 rg
+BT /F1 11 Tf 150 537 Td (,) Tj ET
+0.941 0.949 0.961 rg
+154 535 23 14 re f
+0.706 0.157 0.275 rg
+BT /F4 11 Tf 156 537 Td (.md) Tj ET
+0.125 0.141 0.173 rg
+BT /F1 11 Tf 179 537 Td (,) Tj ET
+0.941 0.949 0.961 rg
+183 535 37 14 re f
+0.706 0.157 0.275 rg
+BT /F4 11 Tf 185 537 Td (.html) Tj ET
+0.125 0.141 0.173 rg
+BT /F1 11 Tf 221 537 Td (,) Tj ET
+BT /F1 11 Tf 227 537 Td (and) Tj ET
+0.941 0.949 0.961 rg
+245 535 30 14 re f
+0.706 0.157 0.275 rg
+BT /F4 11 Tf 247 537 Td (.txt) Tj ET
+0.125 0.141 0.173 rg
+BT /F1 11 Tf 276 537 Td (inputs) Tj ET
+BT /F1 11 Tf 308 537 Td (out) Tj ET
+BT /F1 11 Tf 326 537 Td (of) Tj ET
+BT /F1 11 Tf 339 537 Td (the) Tj ET
+BT /F1 11 Tf 357 537 Td (box) Tj ET
+0.235 0.392 0.667 rg
+BT /F2 11 Tf 62 518 Td (*) Tj ET
+0.125 0.141 0.173 rg
+BT /F1 11 Tf 74 518 Td (Renders) Tj ET
+BT /F2 11 Tf 117 518 Td (bold) Tj ET
+BT /F1 11 Tf 142 518 Td (,) Tj ET
+BT /F3 11 Tf 148 518 Td (italic) Tj ET
+BT /F1 11 Tf 174 518 Td (,) Tj ET
+BT /F1 11 Tf 180 518 Td (and) Tj ET
+0.941 0.949 0.961 rg
+198 516 43 14 re f
+0.706 0.157 0.275 rg
+BT /F4 11 Tf 200 518 Td (inline) Tj ET
+0.125 0.141 0.173 rg
+0.941 0.949 0.961 rg
+241 516 30 14 re f
+0.706 0.157 0.275 rg
+BT /F4 11 Tf 243 518 Td (code) Tj ET
+0.125 0.141 0.173 rg
+BT /F1 11 Tf 272 518 Td (spans) Tj ET
+BT /F1 11 Tf 304 518 Td (cleanly) Tj ET
+BT /F1 11 Tf 341 518 Td (with) Tj ET
+BT /F1 11 Tf 365 518 Td (accurate) Tj ET
+BT /F1 11 Tf 410 518 Td (word) Tj ET
+BT /F1 11 Tf 437 518 Td (wrapping) Tj ET
+0.235 0.392 0.667 rg
+BT /F2 11 Tf 62 499 Td (*) Tj ET
+0.125 0.141 0.173 rg
+BT /F1 11 Tf 74 499 Td (Generates) Tj ET
+BT /F1 11 Tf 126 499 Td (crisp) Tj ET
+BT /F1 11 Tf 153 499 Td (pipe) Tj ET
+BT /F1 11 Tf 175 499 Td (tables,) Tj ET
+BT /F1 11 Tf 211 499 Td (shaded) Tj ET
+BT /F1 11 Tf 248 499 Td (code) Tj ET
+BT /F1 11 Tf 274 499 Td (blocks,) Tj ET
+BT /F1 11 Tf 312 499 Td (blockquotes,) Tj ET
+BT /F1 11 Tf 376 499 Td (and) Tj ET
+BT /F1 11 Tf 396 499 Td (horizontal) Tj ET
+BT /F1 11 Tf 446 499 Td (rules) Tj ET
+0.235 0.392 0.667 rg
+BT /F2 11 Tf 62 480 Td (*) Tj ET
+0.125 0.141 0.173 rg
+BT /F1 11 Tf 74 480 Td (Automatic) Tj ET
+BT /F1 11 Tf 126 480 Td (pagination) Tj ET
+BT /F1 11 Tf 178 480 Td (with) Tj ET
+BT /F1 11 Tf 202 480 Td (running) Tj ET
+BT /F1 11 Tf 240 480 Td (headers) Tj ET
+BT /F1 11 Tf 281 480 Td (and) Tj ET
+0.941 0.949 0.961 rg
+300 478 30 14 re f
+0.706 0.157 0.275 rg
+BT /F4 11 Tf 302 480 Td (Page) Tj ET
+0.125 0.141 0.173 rg
+0.941 0.949 0.961 rg
+329 478 10 14 re f
+0.706 0.157 0.275 rg
+BT /F4 11 Tf 331 480 Td (X) Tj ET
+0.125 0.141 0.173 rg
+0.941 0.949 0.961 rg
+339 478 17 14 re f
+0.706 0.157 0.275 rg
+BT /F4 11 Tf 341 480 Td (of) Tj ET
+0.125 0.141 0.173 rg
+0.941 0.949 0.961 rg
+355 478 10 14 re f
+0.706 0.157 0.275 rg
+BT /F4 11 Tf 357 480 Td (Y) Tj ET
+0.125 0.141 0.173 rg
+BT /F1 11 Tf 367 480 Td (footers) Tj ET
+0.118 0.165 0.243 rg
+BT /F2 16 Tf 54 450 Td (Quick) Tj ET
+BT /F2 16 Tf 102 450 Td (Example) Tj ET
+0.961 0.969 0.980 rg
+54 360 487 81 re f
+0.843 0.863 0.894 RG
+0.6 w 54 360 487 81 re S
+0.149 0.176 0.220 rg
+BT /F4 9 Tf 64 424 Td (import std.sysutil) Tj ET
+BT /F4 9 Tf 64 398 Td (fn main\(\) -> int:) Tj ET
+BT /F4 9 Tf 64 385 Td (    put "Hello from pure Cluster PDF!") Tj ET
+BT /F4 9 Tf 64 372 Td (    return 0) Tj ET
+0.118 0.165 0.243 rg
+BT /F2 16 Tf 54 330 Td (Benchmark) Tj ET
+BT /F2 16 Tf 146 330 Td (Comparison) Tj ET
+0.925 0.941 0.965 rg
+54 300 484 21 re f
+0.784 0.808 0.847 RG
+0.5 w 54 300 484 21 re S
+0.118 0.137 0.176 rg
+BT /F2 10 Tf 59 306 Td (Engine) Tj ET
+0.5 w 175 300 m 175 321 l S
+0.118 0.137 0.176 rg
+BT /F2 10 Tf 180 306 Td (Binary Size) Tj ET
+0.5 w 296 300 m 296 321 l S
+0.118 0.137 0.176 rg
+BT /F2 10 Tf 301 306 Td (Cold Start) Tj ET
+0.5 w 417 300 m 417 321 l S
+0.118 0.137 0.176 rg
+BT /F2 10 Tf 422 306 Td (External Runtime) Tj ET
+0.784 0.808 0.847 RG
+0.5 w 54 279 484 21 re S
+0.118 0.137 0.176 rg
+BT /F1 10 Tf 59 285 Td (cluster-pdf) Tj ET
+0.5 w 175 279 m 175 300 l S
+0.118 0.137 0.176 rg
+BT /F1 10 Tf 180 285 Td (~250 KB) Tj ET
+0.5 w 296 279 m 296 300 l S
+0.118 0.137 0.176 rg
+BT /F1 10 Tf 301 285 Td (< 2 ms) Tj ET
+0.5 w 417 279 m 417 300 l S
+0.118 0.137 0.176 rg
+BT /F1 10 Tf 422 285 Td (None \(Pure Native\)) Tj ET
+0.784 0.808 0.847 RG
+0.5 w 54 258 484 21 re S
+0.118 0.137 0.176 rg
+BT /F1 10 Tf 59 264 Td (Puppeteer + Chrome) Tj ET
+0.5 w 175 258 m 175 279 l S
+0.118 0.137 0.176 rg
+BT /F1 10 Tf 180 264 Td (~350 MB) Tj ET
+0.5 w 296 258 m 296 279 l S
+0.118 0.137 0.176 rg
+BT /F1 10 Tf 301 264 Td (800+ ms) Tj ET
+0.5 w 417 258 m 417 279 l S
+0.118 0.137 0.176 rg
+BT /F1 10 Tf 422 264 Td (Node.js + Chromium) Tj ET
+0.784 0.808 0.847 RG
+0.5 w 54 237 484 21 re S
+0.118 0.137 0.176 rg
+BT /F1 10 Tf 59 243 Td (WeasyPrint) Tj ET
+0.5 w 175 237 m 175 258 l S
+0.118 0.137 0.176 rg
+BT /F1 10 Tf 180 243 Td (~90 MB) Tj ET
+0.5 w 296 237 m 296 258 l S
+0.118 0.137 0.176 rg
+BT /F1 10 Tf 301 243 Td (350+ ms) Tj ET
+0.5 w 417 237 m 417 258 l S
+0.118 0.137 0.176 rg
+BT /F1 10 Tf 422 243 Td (Python + Cairo/Pango) Tj ET
+0.784 0.808 0.847 RG
+0.8 w 54 225 m 541 225 l S
+0.235 0.392 0.667 rg
+BT /F2 11 Tf 58 204 Td (1.) Tj ET
+0.125 0.141 0.173 rg
+BT /F1 11 Tf 78 204 Td (Single-pass) Tj ET
+BT /F1 11 Tf 138 204 Td (O\(N\)) Tj ET
+0.941 0.949 0.961 rg
+161 202 43 14 re f
+0.706 0.157 0.275 rg
+BT /F4 11 Tf 163 204 Td (StrBuf) Tj ET
+0.125 0.141 0.173 rg
+BT /F1 11 Tf 206 204 Td (PDF) Tj ET
+BT /F1 11 Tf 231 204 Td (stream) Tj ET
+BT /F1 11 Tf 267 204 Td (assembly) Tj ET
+0.235 0.392 0.667 rg
+BT /F2 11 Tf 58 185 Td (2.) Tj ET
+0.125 0.141 0.173 rg
+BT /F1 11 Tf 78 185 Td (Accurate) Tj ET
+BT /F1 11 Tf 124 185 Td (Type1) Tj ET
+BT /F1 11 Tf 158 185 Td (Helvetica) Tj ET
+BT /F1 11 Tf 206 185 Td (&) Tj ET
+BT /F1 11 Tf 215 185 Td (Courier) Tj ET
+BT /F1 11 Tf 252 185 Td (glyph) Tj ET
+BT /F1 11 Tf 281 185 Td (width) Tj ET
+BT /F1 11 Tf 311 185 Td (tables) Tj ET
+0.235 0.392 0.667 rg
+BT /F2 11 Tf 58 166 Td (3.) Tj ET
+0.125 0.141 0.173 rg
+BT /F1 11 Tf 78 166 Td (Batch) Tj ET
+BT /F1 11 Tf 109 166 Td (directory) Tj ET
+BT /F1 11 Tf 154 166 Td (conversion) Tj ET
+BT /F1 11 Tf 210 166 Td (with) Tj ET
+0.941 0.949 0.961 rg
+232 164 43 14 re f
+0.706 0.157 0.275 rg
+BT /F4 11 Tf 234 166 Td (--json) Tj ET
+0.125 0.141 0.173 rg
+BT /F1 11 Tf 276 166 Td (reporting) Tj ET
+0.871 0.886 0.910 RG
+0.4 w 54 44 m 541 44 l S
+0.471 0.502 0.549 rg
+BT /F1 9 Tf 496 28 Td (Page 1 of 1) Tj ET
+
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000212 00000 n 
+0000000314 00000 n 
+0000000419 00000 n 
+0000000514 00000 n 
+0000000652 00000 n 
+0000000808 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R /Info 7 0 R >>
+startxref
+10564
+%%EOF

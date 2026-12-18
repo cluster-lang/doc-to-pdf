@@ -1,0 +1,341 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [8 0 R 10 0 R 12 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+7 0 obj
+<< /Producer (cluster-pdf 1.0 - Pure Cluster) /Title (Quarterly Architecture & Billing Report) >>
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 4033 >>
+stream
+0.118 0.227 0.541 rg
+48 739 499 49 re f
+1 1 1 rg
+BT /F2 11 Tf 198 761 Td (Quarterly) Tj ET
+BT /F2 11 Tf 249 761 Td (Architecture) Tj ET
+BT /F2 11 Tf 317 761 Td (&) Tj ET
+BT /F2 11 Tf 326 761 Td (Billing) Tj ET
+BT /F2 11 Tf 362 761 Td (Report) Tj ET
+0.278 0.333 0.412 rg
+BT /F3 11 Tf 144 716 Td (Single-file) Tj ET
+BT /F3 11 Tf 195 716 Td (HTML) Tj ET
+BT /F3 11 Tf 229 716 Td (+) Tj ET
+BT /F3 11 Tf 238 716 Td (CSS) Tj ET
+BT /F3 11 Tf 263 716 Td (compiled) Tj ET
+BT /F3 11 Tf 309 716 Td (directly) Tj ET
+BT /F3 11 Tf 348 716 Td (to) Tj ET
+BT /F3 11 Tf 360 716 Td (PDF) Tj ET
+BT /F3 11 Tf 385 716 Td (by) Tj ET
+BT /F3 11 Tf 400 716 Td (cluster-pdf) Tj ET
+0.937 0.965 1 rg
+48 635 499 52 re f
+0.145 0.388 0.922 RG
+3.0 w 48 635 m 48 687 l S
+0.118 0.251 0.686 rg
+BT /F2 11 Tf 62 666 Td (Executive) Tj ET
+BT /F2 11 Tf 118 666 Td (Summary:) Tj ET
+BT /F1 11 Tf 175 666 Td (This) Tj ET
+BT /F1 11 Tf 199 666 Td (multi-page) Tj ET
+BT /F1 11 Tf 253 666 Td (PDF) Tj ET
+BT /F1 11 Tf 278 666 Td (was) Tj ET
+BT /F1 11 Tf 302 666 Td (generated) Tj ET
+BT /F1 11 Tf 352 666 Td (from) Tj ET
+BT /F1 11 Tf 377 666 Td (a) Tj ET
+BT /F1 11 Tf 386 666 Td (single) Tj ET
+BT /F1 11 Tf 417 666 Td (HTML) Tj ET
+BT /F1 11 Tf 451 666 Td (file) Tj ET
+BT /F1 11 Tf 469 666 Td (with) Tj ET
+0.118 0.251 0.686 rg
+BT /F1 11 Tf 62 650 Td (embedded) Tj ET
+BT /F1 11 Tf 114 650 Td (CSS) Tj ET
+BT /F1 11 Tf 140 650 Td (and) Tj ET
+BT /F1 11 Tf 160 650 Td (explicit) Tj ET
+0.941 0.949 0.961 rg
+196 648 37 14 re f
+0.706 0.157 0.275 rg
+BT /F4 11 Tf 198 650 Td (.page) Tj ET
+0.118 0.251 0.686 rg
+BT /F1 11 Tf 234 650 Td (separation--without) Tj ET
+BT /F1 11 Tf 330 650 Td (Chromium) Tj ET
+BT /F1 11 Tf 382 650 Td (or) Tj ET
+BT /F1 11 Tf 394 650 Td (Python.) Tj ET
+0.796 0.835 0.882 RG
+1.0 w 48 599 m 547 599 l S
+0.059 0.090 0.165 rg
+BT /F2 11 Tf 48 608 Td (1.) Tj ET
+BT /F2 11 Tf 60 608 Td (Service) Tj ET
+BT /F2 11 Tf 104 608 Td (Breakdown) Tj ET
+0.118 0.227 0.541 rg
+48 573 496 22 re f
+0.784 0.808 0.847 RG
+0.5 w 48 573 496 22 re S
+1 1 1 rg
+BT /F2 10 Tf 53 579 Td (Component) Tj ET
+0.5 w 172 573 m 172 595 l S
+1 1 1 rg
+BT /F2 10 Tf 177 579 Td (Runtime) Tj ET
+0.5 w 296 573 m 296 595 l S
+1 1 1 rg
+BT /F2 10 Tf 301 579 Td (Cold Start) Tj ET
+0.5 w 420 573 m 420 595 l S
+1 1 1 rg
+BT /F2 10 Tf 425 579 Td (Status) Tj ET
+0.973 0.980 0.988 rg
+48 551 496 22 re f
+0.784 0.808 0.847 RG
+0.5 w 48 551 496 22 re S
+0.118 0.161 0.231 rg
+BT /F1 10 Tf 53 557 Td (cluster-pdf) Tj ET
+0.5 w 172 551 m 172 573 l S
+0.118 0.161 0.231 rg
+BT /F1 10 Tf 177 557 Td (Pure Native) Tj ET
+0.5 w 296 551 m 296 573 l S
+0.118 0.161 0.231 rg
+BT /F1 10 Tf 301 557 Td (1 ms) Tj ET
+0.5 w 420 551 m 420 573 l S
+0.118 0.161 0.231 rg
+BT /F1 10 Tf 425 557 Td (Production) Tj ET
+0.973 0.980 0.988 rg
+48 529 496 22 re f
+0.784 0.808 0.847 RG
+0.5 w 48 529 496 22 re S
+0.118 0.161 0.231 rg
+BT /F1 10 Tf 53 535 Td (cluster-image-to-webp) Tj ET
+0.5 w 172 529 m 172 551 l S
+0.118 0.161 0.231 rg
+BT /F1 10 Tf 177 535 Td (Pure Native) Tj ET
+0.5 w 296 529 m 296 551 l S
+0.118 0.161 0.231 rg
+BT /F1 10 Tf 301 535 Td (2 ms) Tj ET
+0.5 w 420 529 m 420 551 l S
+0.118 0.161 0.231 rg
+BT /F1 10 Tf 425 535 Td (Production) Tj ET
+0.973 0.980 0.988 rg
+48 507 496 22 re f
+0.784 0.808 0.847 RG
+0.5 w 48 507 496 22 re S
+0.118 0.161 0.231 rg
+BT /F1 10 Tf 53 513 Td (cluster-ssg) Tj ET
+0.5 w 172 507 m 172 529 l S
+0.118 0.161 0.231 rg
+BT /F1 10 Tf 177 513 Td (Pure Native) Tj ET
+0.5 w 296 507 m 296 529 l S
+0.118 0.161 0.231 rg
+BT /F1 10 Tf 301 513 Td (18 ms) Tj ET
+0.5 w 420 507 m 420 529 l S
+0.118 0.161 0.231 rg
+BT /F1 10 Tf 425 513 Td (Production) Tj ET
+0.863 0.988 0.906 rg
+48 471 499 28 re f
+0.525 0.937 0.675 RG
+1.0 w 48 471 499 28 re S
+0.086 0.396 0.204 rg
+BT /F2 11 Tf 166 482 Td (All) Tj ET
+BT /F2 11 Tf 183 482 Td (systems) Tj ET
+BT /F2 11 Tf 232 482 Td (verified) Tj ET
+BT /F2 11 Tf 274 482 Td (with) Tj ET
+BT /F2 11 Tf 301 482 Td (0) Tj ET
+BT /F2 11 Tf 310 482 Td (external) Tj ET
+BT /F2 11 Tf 355 482 Td (dependencies) Tj ET
+0.871 0.886 0.910 RG
+0.4 w 48 44 m 547 44 l S
+0.471 0.502 0.549 rg
+BT /F1 9 Tf 502 28 Td (Page 1 of 3) Tj ET
+
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 3024 >>
+stream
+0.796 0.835 0.882 RG
+1.0 w 48 768 m 547 768 l S
+0.059 0.090 0.165 rg
+BT /F2 11 Tf 48 777 Td (2.) Tj ET
+BT /F2 11 Tf 60 777 Td (Page) Tj ET
+BT /F2 11 Tf 90 777 Td (Two:) Tj ET
+BT /F2 11 Tf 120 777 Td (Code) Tj ET
+BT /F2 11 Tf 150 777 Td (&) Tj ET
+BT /F2 11 Tf 159 777 Td (Technical) Tj ET
+BT /F2 11 Tf 214 777 Td (Notes) Tj ET
+0.118 0.161 0.231 rg
+BT /F1 11 Tf 48 753 Td (Each) Tj ET
+0.941 0.949 0.961 rg
+74 751 30 14 re f
+0.706 0.157 0.275 rg
+BT /F4 11 Tf 76 753 Td (<div) Tj ET
+0.118 0.161 0.231 rg
+0.941 0.949 0.961 rg
+103 751 89 14 re f
+0.706 0.157 0.275 rg
+BT /F4 11 Tf 105 753 Td (class="page">) Tj ET
+0.118 0.161 0.231 rg
+BT /F1 11 Tf 194 753 Td (starts) Tj ET
+BT /F1 11 Tf 225 753 Td (on) Tj ET
+BT /F1 11 Tf 239 753 Td (a) Tj ET
+BT /F1 11 Tf 248 753 Td (fresh) Tj ET
+BT /F1 11 Tf 275 753 Td (PDF) Tj ET
+BT /F1 11 Tf 301 753 Td (page) Tj ET
+BT /F1 11 Tf 327 753 Td (automatically.) Tj ET
+0.059 0.090 0.165 rg
+48 711 499 31 re f
+0.200 0.255 0.333 RG
+0.6 w 48 711 499 31 re S
+0.886 0.910 0.941 rg
+BT /F4 11 Tf 58 723 Td (cluster-pdf report.html -o report.pdf --force) Tj ET
+0.235 0.392 0.667 rg
+BT /F2 11 Tf 56 692 Td (*) Tj ET
+0.118 0.161 0.231 rg
+BT /F1 11 Tf 68 692 Td (Supports) Tj ET
+BT /F2 11 Tf 114 692 Td (<style>) Tj ET
+BT /F1 11 Tf 155 692 Td (rules) Tj ET
+BT /F1 11 Tf 181 692 Td (\(tags,) Tj ET
+0.941 0.949 0.961 rg
+210 690 56 14 re f
+0.706 0.157 0.275 rg
+BT /F4 11 Tf 212 692 Td (.classes) Tj ET
+0.118 0.161 0.231 rg
+BT /F1 11 Tf 268 692 Td (,) Tj ET
+0.941 0.949 0.961 rg
+272 690 30 14 re f
+0.706 0.157 0.275 rg
+BT /F4 11 Tf 274 692 Td (#ids) Tj ET
+0.118 0.161 0.231 rg
+BT /F1 11 Tf 303 692 Td (,) Tj ET
+0.941 0.949 0.961 rg
+307 690 37 14 re f
+0.706 0.157 0.275 rg
+BT /F4 11 Tf 309 692 Td (@page) Tj ET
+0.118 0.161 0.231 rg
+BT /F1 11 Tf 345 692 Td (\)) Tj ET
+0.235 0.392 0.667 rg
+BT /F2 11 Tf 56 673 Td (*) Tj ET
+0.118 0.161 0.231 rg
+BT /F1 11 Tf 68 673 Td (Supports) Tj ET
+BT /F1 11 Tf 114 673 Td (inline) Tj ET
+0.941 0.949 0.961 rg
+141 671 76 14 re f
+0.706 0.157 0.275 rg
+BT /F4 11 Tf 143 673 Td (style="...") Tj ET
+0.118 0.161 0.231 rg
+BT /F1 11 Tf 218 673 Td (overrides) Tj ET
+0.235 0.392 0.667 rg
+BT /F2 11 Tf 56 654 Td (*) Tj ET
+0.118 0.161 0.231 rg
+BT /F1 11 Tf 68 654 Td (Supports) Tj ET
+BT /F1 11 Tf 114 654 Td (explicit) Tj ET
+BT /F1 11 Tf 152 654 Td (page) Tj ET
+BT /F1 11 Tf 178 654 Td (breaks) Tj ET
+BT /F1 11 Tf 213 654 Td (via) Tj ET
+0.941 0.949 0.961 rg
+228 652 37 14 re f
+0.706 0.157 0.275 rg
+BT /F4 11 Tf 230 654 Td (.page) Tj ET
+0.118 0.161 0.231 rg
+BT /F1 11 Tf 266 654 Td (or) Tj ET
+0.941 0.949 0.961 rg
+277 652 122 14 re f
+0.706 0.157 0.275 rg
+BT /F4 11 Tf 279 654 Td (page-break-before:) Tj ET
+0.118 0.161 0.231 rg
+0.941 0.949 0.961 rg
+398 652 43 14 re f
+0.706 0.157 0.275 rg
+BT /F4 11 Tf 400 654 Td (always) Tj ET
+0.118 0.161 0.231 rg
+0.471 0.502 0.549 rg
+BT /F1 9 Tf 48 810 Td (Quarterly Architecture & Billing Report) Tj ET
+0.871 0.886 0.910 RG
+0.4 w 48 804 m 547 804 l S
+0.871 0.886 0.910 RG
+0.4 w 48 44 m 547 44 l S
+0.471 0.502 0.549 rg
+BT /F1 9 Tf 502 28 Td (Page 2 of 3) Tj ET
+
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 13 0 R >>
+endobj
+13 0 obj
+<< /Length 1140 >>
+stream
+0.796 0.835 0.882 RG
+1.0 w 48 768 m 547 768 l S
+0.059 0.090 0.165 rg
+BT /F2 11 Tf 48 777 Td (3.) Tj ET
+BT /F2 11 Tf 60 777 Td (Page) Tj ET
+BT /F2 11 Tf 90 777 Td (Three:) Tj ET
+BT /F2 11 Tf 127 777 Td (Sign-Off) Tj ET
+0.996 0.953 0.780 rg
+48 728 499 36 re f
+0.961 0.620 0.043 RG
+1.0 w 48 728 499 36 re S
+0.573 0.251 0.055 rg
+BT /F1 11 Tf 62 743 Td (Approved) Tj ET
+BT /F1 11 Tf 111 743 Td (for) Tj ET
+BT /F1 11 Tf 126 743 Td (multi-OS) Tj ET
+BT /F1 11 Tf 172 743 Td (release) Tj ET
+BT /F1 11 Tf 210 743 Td (\(Linux,) Tj ET
+BT /F1 11 Tf 247 743 Td (Windows) Tj ET
+BT /F1 11 Tf 293 743 Td (.exe,) Tj ET
+BT /F1 11 Tf 320 743 Td (macOS\).) Tj ET
+0.392 0.455 0.545 rg
+BT /F1 11 Tf 354 695 Td (Generated) Tj ET
+BT /F1 11 Tf 406 695 Td (by) Tj ET
+BT /F1 11 Tf 421 695 Td (Mohammad) Tj ET
+BT /F1 11 Tf 480 695 Td (Zaid) Tj ET
+BT /F1 11 Tf 504 695 Td (/) Tj ET
+BT /F1 11 Tf 513 695 Td (Cluster) Tj ET
+0.471 0.502 0.549 rg
+BT /F1 9 Tf 48 810 Td (Quarterly Architecture & Billing Report) Tj ET
+0.871 0.886 0.910 RG
+0.4 w 48 804 m 547 804 l S
+0.871 0.886 0.910 RG
+0.4 w 48 44 m 547 44 l S
+0.471 0.502 0.549 rg
+BT /F1 9 Tf 502 28 Td (Page 3 of 3) Tj ET
+
+endstream
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000129 00000 n 
+0000000226 00000 n 
+0000000328 00000 n 
+0000000433 00000 n 
+0000000528 00000 n 
+0000000641 00000 n 
+0000000797 00000 n 
+0000004882 00000 n 
+0000005040 00000 n 
+0000008117 00000 n 
+0000008275 00000 n 
+trailer
+<< /Size 14 /Root 1 0 R /Info 7 0 R >>
+startxref
+9468
+%%EOF

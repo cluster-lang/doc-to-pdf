@@ -1,0 +1,43 @@
+---
+title: Cluster-PDF: Pure Native Document Engine
+subtitle: Zero-dependency .cld, Markdown, and HTML to PDF conversion
+author: Mohammad Zaid
+date: 2026-12-18
+---
+
+# Overview
+
+`cluster-pdf` is a standalone, **zero-dependency** PDF generator written in **100% pure Cluster**. It compiles to a single native binary with ~0 ms cold start and requires *no* Chromium, Puppeteer, Python, or LaTeX installation.
+
+::note Built for CMS pipelines, invoice generation, automated reports, and open-access research publishing (`cluster-ssg` / `xk-research-paper`).
+
+## Key Capabilities
+
+- Supports `.cld`, `.md`, `.html`, and `.txt` inputs out of the box
+- Renders **bold**, *italic*, and `inline code` spans cleanly with accurate word wrapping
+- Generates crisp pipe tables, shaded code blocks, blockquotes, and horizontal rules
+- Automatic pagination with running headers and `Page X of Y` footers
+
+## Quick Example
+
+```cluster
+import std.sysutil
+
+fn main() -> int:
+    put "Hello from pure Cluster PDF!"
+    return 0
+```
+
+## Benchmark Comparison
+
+| Engine | Binary Size | Cold Start | External Runtime |
+| --- | --- | --- | --- |
+| cluster-pdf | ~250 KB | < 2 ms | None (Pure Native) |
+| Puppeteer + Chrome | ~350 MB | 800+ ms | Node.js + Chromium |
+| WeasyPrint | ~90 MB | 350+ ms | Python + Cairo/Pango |
+
+---
+
+1. Single-pass O(N) `StrBuf` PDF stream assembly
+2. Accurate Type1 Helvetica & Courier glyph width tables
+3. Batch directory conversion with `--json` reporting

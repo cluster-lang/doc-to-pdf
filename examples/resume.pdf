@@ -1,0 +1,282 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [8 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+7 0 obj
+<< /Producer (cluster-pdf 1.0 - Pure Cluster) /Title (Mohammad Zaid -- Systems & Compiler Engineer) /Author (mohammadzaidkhanofficial@gmail.com | github.com/cluster-lang) >>
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 7554 >>
+stream
+0.078 0.110 0.165 rg
+BT /F2 22 Tf 46 774 Td (Mohammad) Tj ET
+BT /F2 22 Tf 175 774 Td (Zaid) Tj ET
+BT /F2 22 Tf 228 774 Td (--) Tj ET
+BT /F2 22 Tf 257 774 Td (Systems) Tj ET
+BT /F2 22 Tf 358 774 Td (&) Tj ET
+BT /F2 22 Tf 375 774 Td (Compiler) Tj ET
+0.078 0.110 0.165 rg
+BT /F2 22 Tf 46 747 Td (Engineer) Tj ET
+0.431 0.463 0.510 rg
+BT /F1 10 Tf 46 732 Td (mohammadzaidkhanofficial@gmail.com) Tj ET
+BT /F1 10 Tf 218 732 Td (|) Tj ET
+BT /F1 10 Tf 226 732 Td (github.com/cluster-lang) Tj ET
+BT /F1 10 Tf 333 732 Td (|) Tj ET
+BT /F1 10 Tf 340 732 Td (New) Tj ET
+BT /F1 10 Tf 363 732 Td (Delhi,) Tj ET
+BT /F1 10 Tf 391 732 Td (India) Tj ET
+0.235 0.392 0.667 RG
+1.2 w 46 723 m 549 723 l S
+0.078 0.110 0.165 rg
+BT /F2 20 Tf 46 683 Td (Summary) Tj ET
+0.824 0.847 0.886 RG
+0.6 w 46 679 m 549 679 l S
+0.125 0.141 0.173 rg
+BT /F1 11 Tf 46 658 Td (Creator) Tj ET
+BT /F1 11 Tf 84 658 Td (of) Tj ET
+BT /F1 11 Tf 97 658 Td (the) Tj ET
+BT /F2 11 Tf 115 658 Td (Cluster) Tj ET
+BT /F1 11 Tf 156 658 Td (programming) Tj ET
+BT /F1 11 Tf 221 658 Td (language) Tj ET
+BT /F1 11 Tf 267 658 Td (and) Tj ET
+BT /F1 11 Tf 287 658 Td (zero-dependency) Tj ET
+BT /F1 11 Tf 372 658 Td (native) Tj ET
+BT /F1 11 Tf 405 658 Td (developer) Tj ET
+BT /F1 11 Tf 454 658 Td (tools) Tj ET
+BT /F1 11 Tf 480 658 Td (\() Tj ET
+0.125 0.141 0.173 rg
+0.941 0.949 0.961 rg
+44 640 76 14 re f
+0.706 0.157 0.275 rg
+BT /F4 11 Tf 46 642 Td (cluster-pdf) Tj ET
+0.125 0.141 0.173 rg
+BT /F1 11 Tf 122 642 Td (,) Tj ET
+0.941 0.949 0.961 rg
+126 640 142 14 re f
+0.706 0.157 0.275 rg
+BT /F4 11 Tf 128 642 Td (cluster-image-to-webp) Tj ET
+0.125 0.141 0.173 rg
+BT /F1 11 Tf 269 642 Td (,) Tj ET
+0.941 0.949 0.961 rg
+273 640 76 14 re f
+0.706 0.157 0.275 rg
+BT /F4 11 Tf 275 642 Td (cluster-ssg) Tj ET
+0.125 0.141 0.173 rg
+BT /F1 11 Tf 351 642 Td (\).) Tj ET
+BT /F1 11 Tf 361 642 Td (Focused) Tj ET
+BT /F1 11 Tf 406 642 Td (on) Tj ET
+BT /F3 11 Tf 420 642 Td (sub-millisecond) Tj ET
+BT /F3 11 Tf 498 642 Td (cold) Tj ET
+BT /F3 11 Tf 521 642 Td (start) Tj ET
+0.125 0.141 0.173 rg
+BT /F1 11 Tf 46 626 Td (,) Tj ET
+BT /F1 11 Tf 52 626 Td (pure) Tj ET
+BT /F1 11 Tf 76 626 Td (native) Tj ET
+BT /F1 11 Tf 108 626 Td (compilation,) Tj ET
+BT /F1 11 Tf 169 626 Td (and) Tj ET
+BT /F1 11 Tf 189 626 Td (compact) Tj ET
+BT /F1 11 Tf 234 626 Td (binaries.) Tj ET
+0.078 0.110 0.165 rg
+BT /F2 20 Tf 46 589 Td (Experience) Tj ET
+0.824 0.847 0.886 RG
+0.6 w 46 585 m 549 585 l S
+0.165 0.212 0.290 rg
+BT /F2 13 Tf 46 558 Td (Lead) Tj ET
+BT /F2 13 Tf 82 558 Td (Compiler) Tj ET
+BT /F2 13 Tf 141 558 Td (&) Tj ET
+BT /F2 13 Tf 151 558 Td (Systems) Tj ET
+BT /F2 13 Tf 210 558 Td (Architect) Tj ET
+BT /F2 13 Tf 271 558 Td (\(2024) Tj ET
+BT /F2 13 Tf 310 558 Td (--) Tj ET
+BT /F2 13 Tf 327 558 Td (Present\)) Tj ET
+0.125 0.141 0.173 rg
+BT /F3 11 Tf 46 539 Td (Cluster) Tj ET
+BT /F3 11 Tf 83 539 Td (Language) Tj ET
+BT /F3 11 Tf 134 539 Td (Project) Tj ET
+BT /F1 11 Tf 172 539 Td (--) Tj ET
+BT /F1 11 Tf 182 539 Td (Remote) Tj ET
+0.235 0.392 0.667 rg
+BT /F2 11 Tf 54 517 Td (*) Tj ET
+0.125 0.141 0.173 rg
+BT /F1 11 Tf 66 517 Td (Built) Tj ET
+BT /F2 11 Tf 91 517 Td (Cluster) Tj ET
+BT /F2 11 Tf 132 517 Td (v2) Tj ET
+BT /F1 11 Tf 147 517 Td (\() Tj ET
+0.941 0.949 0.961 rg
+152 515 23 14 re f
+0.706 0.157 0.275 rg
+BT /F4 11 Tf 154 517 Td (cl2) Tj ET
+0.125 0.141 0.173 rg
+BT /F1 11 Tf 177 517 Td (\)) Tj ET
+BT /F1 11 Tf 183 517 Td (with) Tj ET
+BT /F1 11 Tf 207 517 Td (both) Tj ET
+BT /F1 11 Tf 231 517 Td (LLVM) Tj ET
+BT /F1 11 Tf 266 517 Td (and) Tj ET
+BT /F1 11 Tf 286 517 Td (native) Tj ET
+0.941 0.949 0.961 rg
+316 515 37 14 re f
+0.706 0.157 0.275 rg
+BT /F4 11 Tf 318 517 Td (cl-il) Tj ET
+0.125 0.141 0.173 rg
+BT /F1 11 Tf 354 517 Td (backends.) Tj ET
+0.235 0.392 0.667 rg
+BT /F2 11 Tf 54 498 Td (*) Tj ET
+0.125 0.141 0.173 rg
+BT /F1 11 Tf 66 498 Td (Engineered) Tj ET
+0.941 0.949 0.961 rg
+121 496 76 14 re f
+0.706 0.157 0.275 rg
+BT /F4 11 Tf 123 498 Td (cluster-pdf) Tj ET
+0.125 0.141 0.173 rg
+BT /F1 11 Tf 199 498 Td (:) Tj ET
+BT /F1 11 Tf 205 498 Td (converts) Tj ET
+0.941 0.949 0.961 rg
+247 496 30 14 re f
+0.706 0.157 0.275 rg
+BT /F4 11 Tf 249 498 Td (.cld) Tj ET
+0.125 0.141 0.173 rg
+BT /F1 11 Tf 279 498 Td (,) Tj ET
+BT /F1 11 Tf 285 498 Td (Markdown,) Tj ET
+BT /F1 11 Tf 341 498 Td (HTML+CSS,) Tj ET
+BT /F1 11 Tf 406 498 Td (and) Tj ET
+0.941 0.949 0.961 rg
+425 496 30 14 re f
+0.706 0.157 0.275 rg
+BT /F4 11 Tf 427 498 Td (.tex) Tj ET
+0.125 0.141 0.173 rg
+BT /F1 11 Tf 456 498 Td (to) Tj ET
+BT /F1 11 Tf 468 498 Td (PDF) Tj ET
+BT /F1 11 Tf 494 498 Td (in) Tj ET
+BT /F2 11 Tf 505 498 Td (1.2) Tj ET
+BT /F2 11 Tf 523 498 Td (ms) Tj ET
+BT /F1 11 Tf 542 498 Td (.) Tj ET
+0.235 0.392 0.667 rg
+BT /F2 11 Tf 54 479 Td (*) Tj ET
+0.125 0.141 0.173 rg
+BT /F1 11 Tf 66 479 Td (Built) Tj ET
+0.941 0.949 0.961 rg
+89 477 142 14 re f
+0.706 0.157 0.275 rg
+BT /F4 11 Tf 91 479 Td (cluster-image-to-webp) Tj ET
+0.125 0.141 0.173 rg
+BT /F1 11 Tf 233 479 Td (:) Tj ET
+BT /F1 11 Tf 239 479 Td (pure-Cluster) Tj ET
+BT /F1 11 Tf 301 479 Td (VP8/VP8L) Tj ET
+BT /F1 11 Tf 359 479 Td (encoder) Tj ET
+BT /F1 11 Tf 400 479 Td (outperforming) Tj ET
+BT /F1 11 Tf 469 479 Td (Python/Pillow) Tj ET
+0.125 0.141 0.173 rg
+BT /F1 11 Tf 66 463 Td (end-to-end.) Tj ET
+0.078 0.110 0.165 rg
+BT /F2 20 Tf 46 429 Td (Technical) Tj ET
+BT /F2 20 Tf 147 429 Td (Skills) Tj ET
+0.824 0.847 0.886 RG
+0.6 w 46 425 m 549 425 l S
+0.925 0.941 0.965 rg
+46 393 502 22 re f
+0.784 0.808 0.847 RG
+0.5 w 46 393 502 22 re S
+0.118 0.137 0.176 rg
+BT /F2 10 Tf 51 399 Td (Area) Tj ET
+0.5 w 297 393 m 297 415 l S
+0.118 0.137 0.176 rg
+BT /F2 10 Tf 302 399 Td (Technologies) Tj ET
+0.784 0.808 0.847 RG
+0.5 w 46 371 502 22 re S
+0.118 0.137 0.176 rg
+BT /F1 10 Tf 51 377 Td (Languages) Tj ET
+0.5 w 297 371 m 297 393 l S
+0.118 0.137 0.176 rg
+BT /F1 10 Tf 302 377 Td (Cluster, C, C++, Python, x86_64 Assembly) Tj ET
+0.784 0.808 0.847 RG
+0.5 w 46 349 502 22 re S
+0.118 0.137 0.176 rg
+BT /F1 10 Tf 51 355 Td (Compilers) Tj ET
+0.5 w 297 349 m 297 371 l S
+0.118 0.137 0.176 rg
+BT /F1 10 Tf 302 355 Td (LLVM IR, Custom IL \(cl-il\), Linkers \(ELF, PE32+, M...) Tj ET
+0.784 0.808 0.847 RG
+0.5 w 46 327 502 22 re S
+0.118 0.137 0.176 rg
+BT /F1 10 Tf 51 333 Td (Formats) Tj ET
+0.5 w 297 327 m 297 349 l S
+0.118 0.137 0.176 rg
+BT /F1 10 Tf 302 333 Td (PDF 1.4, WebP \(VP8/VP8L\), PNG/JPEG, TrueTyp...) Tj ET
+0.078 0.110 0.165 rg
+BT /F2 20 Tf 46 293 Td (Highlights) Tj ET
+0.824 0.847 0.886 RG
+0.6 w 46 289 m 549 289 l S
+0.235 0.392 0.667 rg
+BT /F2 11 Tf 50 268 Td (1.) Tj ET
+0.125 0.141 0.173 rg
+BT /F1 11 Tf 70 268 Td (Cluster) Tj ET
+BT /F1 11 Tf 107 268 Td (Ecosystem) Tj ET
+BT /F1 11 Tf 165 268 Td (\(https://github.com/cluster-lang\):) Tj ET
+BT /F1 11 Tf 332 268 Td (200+) Tj ET
+BT /F1 11 Tf 358 268 Td (KB) Tj ET
+BT /F1 11 Tf 376 268 Td (native) Tj ET
+BT /F1 11 Tf 409 268 Td (tools) Tj ET
+BT /F1 11 Tf 435 268 Td (replacing) Tj ET
+BT /F1 11 Tf 481 268 Td (350+) Tj ET
+BT /F1 11 Tf 508 268 Td (MB) Tj ET
+0.125 0.141 0.173 rg
+BT /F1 11 Tf 70 252 Td (runtimes.) Tj ET
+0.235 0.392 0.667 rg
+BT /F2 11 Tf 50 233 Td (2.) Tj ET
+0.125 0.141 0.173 rg
+BT /F1 11 Tf 70 233 Td (Multi-OS) Tj ET
+BT /F1 11 Tf 115 233 Td (delivery) Tj ET
+BT /F1 11 Tf 156 233 Td (targeting) Tj ET
+BT /F1 11 Tf 201 233 Td (Linux,) Tj ET
+BT /F1 11 Tf 234 233 Td (Windows) Tj ET
+BT /F1 11 Tf 281 233 Td (\() Tj ET
+0.941 0.949 0.961 rg
+286 231 30 14 re f
+0.706 0.157 0.275 rg
+BT /F4 11 Tf 288 233 Td (.exe) Tj ET
+0.125 0.141 0.173 rg
+BT /F1 11 Tf 317 233 Td (\),) Tj ET
+BT /F1 11 Tf 327 233 Td (and) Tj ET
+BT /F1 11 Tf 347 233 Td (macOS.) Tj ET
+0.871 0.886 0.910 RG
+0.4 w 46 44 m 549 44 l S
+0.471 0.502 0.549 rg
+BT /F1 9 Tf 504 28 Td (Page 1 of 1) Tj ET
+
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000212 00000 n 
+0000000314 00000 n 
+0000000419 00000 n 
+0000000514 00000 n 
+0000000703 00000 n 
+0000000859 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R /Info 7 0 R >>
+startxref
+8465
+%%EOF

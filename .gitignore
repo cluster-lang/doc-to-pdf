@@ -1,0 +1,8 @@
+*.o
+*.obj
+*.ll
+*.tmp
+bin/cluster-pdf-clil
+src/cl-binary/
+.DS_Store
+Thumbs.db
