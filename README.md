@@ -1,5 +1,7 @@
 # doc-to-pdf (`cluster-pdf`)
 
+> **Status:** This project is under active development — new features will be continuously added over time, and it is **ready for testing and real-world use**.
+
 > **OS Support:** Ready to use on **Linux (Debian 12/13 / Ubuntu x86_64)** and **Windows (`.exe`)**. macOS (`arm64` / `x86_64`) binaries will be added soon via GitHub Actions.
 >
 > *Project status: Active development — more features are continuously being added.*
