@@ -1,9 +1,9 @@
 // Pure Cluster JPEG & PNG image loader for PDF XObject embedding.
 
 import std.strbuf
+import std.compress
 import src.paths
 import src.pdf_writer
-import src.inflate
 
 extern fn fopen(path: ptr, mode: ptr) -> ptr
 extern fn fread(buf: ptr, sz: int, cnt: int, fp: ptr) -> int
@@ -101,6 +101,8 @@ fn img_load_png(raw: string) -> PdfImage:
     mut bit_depth := 0
     mut color_type := 0
     mut interlace := 0
+    mut plte := ""
+    mut trns := ""
     idat_sb := strbuf_new(8192)
 
     mut pos := 8
@@ -116,6 +118,10 @@ fn img_load_png(raw: string) -> PdfImage:
             bit_depth = byte_at(raw, dstart + 8)
             color_type = byte_at(raw, dstart + 9)
             interlace = byte_at(raw, dstart + 12)
+        elif ctype == "PLTE" and clen >= 3:
+            plte = substring(raw, dstart, clen)
+        elif ctype == "tRNS" and clen >= 1:
+            trns = substring(raw, dstart, clen)
         elif ctype == "IDAT":
             strbuf_push_bytes(idat_sb, ptr_add(str_cstr(raw), dstart), clen)
         elif ctype == "IEND":
@@ -130,15 +136,25 @@ fn img_load_png(raw: string) -> PdfImage:
     mut bpp := 0
     if color_type == 0: bpp = 1
     elif color_type == 2: bpp = 3
+    elif color_type == 3:
+        if len(plte) < 3:
+            return PdfImage()
+        bpp = 1
     elif color_type == 4: bpp = 2
     elif color_type == 6: bpp = 4
     else:
         return PdfImage()
 
+    // Fast path: non-alpha 8-bit PNG (color_type 0 or 2) passes raw IDAT zlib stream directly
+    // into PDF with FlateDecode + PNG Predictor 15 — zero pixel decode or recompression!
+    if (color_type == 0 or color_type == 2) and len(zdata) > 0:
+        parms := "/DecodeParms << /Predictor 15 /Colors " + to_text(bpp) + " /BitsPerComponent 8 /Columns " + to_text(w) + " >>"
+        return PdfImage(width=w, height=h, components=bpp, is_jpeg=0, is_flate=1, flate_params=parms, data=zdata)
+
     stride := w * bpp
     expected_bytes := h * (stride + 1)
     inf_buf := mem_alloc(expected_bytes + 64)
-    got_inf := inflate_zlib(zdata, 0, len(zdata), inf_buf, expected_bytes)
+    got_inf := zlib_decompress_ptr(str_cstr(zdata), len(zdata), inf_buf, expected_bytes + 64)
     if got_inf < expected_bytes:
         mem_free(inf_buf)
         return PdfImage()
@@ -151,6 +167,10 @@ fn img_load_png(raw: string) -> PdfImage:
         k = k + 1
 
     rgb_sb := strbuf_new(w * h * 3)
+    alpha_sb := strbuf_new(w * h)
+    mut has_alpha := 0
+    plte_n := len(plte) / 3
+    trns_n := len(trns)
     mut y := 0
     while y < h:
         row_off := y * (stride + 1)
@@ -172,7 +192,21 @@ fn img_load_png(raw: string) -> PdfImage:
         mut px := 0
         while px < w:
             off := px * bpp
-            if bpp == 1:
+            if color_type == 3:
+                pidx := ptr_read_u8(ptr_add(cur_row, off))
+                if pidx < plte_n:
+                    strbuf_push_char(rgb_sb, byte_at(plte, pidx * 3))
+                    strbuf_push_char(rgb_sb, byte_at(plte, pidx * 3 + 1))
+                    strbuf_push_char(rgb_sb, byte_at(plte, pidx * 3 + 2))
+                else:
+                    strbuf_push_char(rgb_sb, 0)
+                    strbuf_push_char(rgb_sb, 0)
+                    strbuf_push_char(rgb_sb, 0)
+                al := if pidx < trns_n: byte_at(trns, pidx) else: 255
+                if al < 255:
+                    has_alpha = 1
+                strbuf_push_char(alpha_sb, al)
+            elif bpp == 1:
                 g := ptr_read_u8(ptr_add(cur_row, off))
                 strbuf_push_char(rgb_sb, g)
                 strbuf_push_char(rgb_sb, g)
@@ -180,10 +214,12 @@ fn img_load_png(raw: string) -> PdfImage:
             elif bpp == 2:
                 g := ptr_read_u8(ptr_add(cur_row, off))
                 al := ptr_read_u8(ptr_add(cur_row, off + 1))
-                comp_g := (g * al + 255 * (255 - al)) / 255
-                strbuf_push_char(rgb_sb, comp_g)
-                strbuf_push_char(rgb_sb, comp_g)
-                strbuf_push_char(rgb_sb, comp_g)
+                strbuf_push_char(rgb_sb, g)
+                strbuf_push_char(rgb_sb, g)
+                strbuf_push_char(rgb_sb, g)
+                if al < 255:
+                    has_alpha = 1
+                strbuf_push_char(alpha_sb, al)
             elif bpp == 3:
                 strbuf_push_char(rgb_sb, ptr_read_u8(ptr_add(cur_row, off)))
                 strbuf_push_char(rgb_sb, ptr_read_u8(ptr_add(cur_row, off + 1)))
@@ -193,9 +229,12 @@ fn img_load_png(raw: string) -> PdfImage:
                 g := ptr_read_u8(ptr_add(cur_row, off + 1))
                 bl := ptr_read_u8(ptr_add(cur_row, off + 2))
                 al := ptr_read_u8(ptr_add(cur_row, off + 3))
-                strbuf_push_char(rgb_sb, (r * al + 255 * (255 - al)) / 255)
-                strbuf_push_char(rgb_sb, (g * al + 255 * (255 - al)) / 255)
-                strbuf_push_char(rgb_sb, (bl * al + 255 * (255 - al)) / 255)
+                strbuf_push_char(rgb_sb, r)
+                strbuf_push_char(rgb_sb, g)
+                strbuf_push_char(rgb_sb, bl)
+                if al < 255:
+                    has_alpha = 1
+                strbuf_push_char(alpha_sb, al)
             px = px + 1
 
         k = 0
@@ -209,7 +248,11 @@ fn img_load_png(raw: string) -> PdfImage:
     mem_free(cur_row)
     rgb_bytes := strbuf_finish(rgb_sb)
     strbuf_free(rgb_sb)
-    return PdfImage(width=w, height=h, components=3, is_jpeg=0, data=rgb_bytes)
+    mut alpha_bytes := ""
+    if has_alpha == 1:
+        alpha_bytes = strbuf_finish(alpha_sb)
+    strbuf_free(alpha_sb)
+    return PdfImage(width=w, height=h, components=3, is_jpeg=0, data=rgb_bytes, alpha_data=alpha_bytes)
 
 fn img_load_for_pdf(path: string, base_dir: string) -> PdfImage:
     mut full := path

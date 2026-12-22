@@ -47,7 +47,7 @@ Measured on Debian Linux (`x86_64`) converting [styled_multipage.html](examples/
 - Automated invoice/receipt/report generation, `cluster-ssg` / `.cld` research-paper PDF export, and batch directory conversion with `--json` output.
 - Verified with `pdfinfo` / `pdftotext` (PDF 1.4 compliant) and tested on Linux (`--llvm`, `--clil`) and Windows (`bin/cluster-pdf.exe` via `wine`).
 
-### Known Gaps to Address Before Universal Release
-1. **Linux Runtime Packaging:** `ldd bin/cluster-pdf` currently references `libcluster_rt.so` from the compiler path. For standalone distribution on other Linux machines, bundle `libcluster_rt.so` alongside `bin/cluster-pdf` with `$ORIGIN` rpath (or fix the `--static-pure` `write` symbol conflict).
-2. **HTML/CSS Limitations:** CSS Flexbox/Grid, external `<link rel="stylesheet">`, `<img>` (JPEG/PNG) embedding, and arbitrary multi-column floats are not yet implemented.
-3. **macOS Binary Verification:** Mach-O objects compile on Linux, and `.github/workflows/release.yml` is in place, but final linking/testing on a real `macos-latest` runner is still needed.
+### Resolved & Remaining Gaps
+1. **Linux Runtime Packaging (Resolved):** `bin/cluster-pdf` is now built with `--static-rt`, so `ldd bin/cluster-pdf` links only `libc` and `libm` with **zero `libcluster_rt.so` dependency**.
+2. **HTML/CSS & Image Support (Upgraded):** `<img>` supports JPEG, grayscale/RGB PNG, indexed `PLTE`+`tRNS` PNG, and RGBA/Gray+Alpha PNG with PDF `/SMask` transparency, plus `border-radius`, `display: flex` columns, `text-transform`, `text-decoration`, `--watermark`, `--landscape`, and clickable `--toc`. Arbitrary browser CSS Grid / JS-driven DOM remain out of scope.
+3. **macOS Binary Verification:** `cluster-lang` now ships multi-OS binaries (`Linux x86_64`, `macOS arm64`, `Windows x86_64`); CI testing on `macos-latest` can build `cluster-pdf` natively.

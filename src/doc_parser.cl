@@ -27,17 +27,21 @@ model DocBlock:
     style: CssStyle
     th_style: CssStyle
     td_style: CssStyle
+    flex_id: int := 0
+    col_id: int := 0
 
 model DocModel:
     meta: DocMeta
     blocks: vector[DocBlock]
     page_size: string := ""
     page_margin: int := -1
+    page_landscape: int := 0
 
 // Inline span kinds: 1 = normal (F1), 2 = bold (F2), 3 = italic (F3), 4 = code (F4)
 model InlineSpan:
     font: int := 1
     text: string := ""
+    link_url: string := ""
 
 fn doc_split_lines(src: string) -> vector[string]:
     lines := vector[string]()
@@ -157,6 +161,25 @@ fn doc_parse_inline_spans(text: string) -> vector[InlineSpan]:
                 i = found + 2
                 continue
 
+        // Strikethrough: ~~...~~
+        if i + 1 < n and byte_at(text, i) == 126 and byte_at(text, i + 1) == 126:
+            mut j := i + 2
+            mut found := -1
+            while j + 1 < n:
+                if byte_at(text, j) == 126 and byte_at(text, j + 1) == 126:
+                    found = j
+                    break
+                j = j + 1
+            if found >= 0:
+                if sb.len > 0:
+                    sp := InlineSpan(font=1, text=strbuf_finish(sb))
+                    list_push(spans, sp)
+                    strbuf_clear(sb)
+                st_txt := substring(text, i + 2, found - (i + 2))
+                list_push(spans, InlineSpan(font=1, text=st_txt))
+                i = found + 2
+                continue
+
         // Italic: *...*
         if byte_at(text, i) == 42:
             mut j := i + 1
@@ -173,7 +196,7 @@ fn doc_parse_inline_spans(text: string) -> vector[InlineSpan]:
                 i = j + 1
                 continue
 
-        // Markdown link: [label](url) -> render "label (url)" or "label" if url == label
+        // Markdown link: [label](url) -> clickable link span
         if byte_at(text, i) == 91:
             mut close_b := i + 1
             while close_b < n and byte_at(text, close_b) != 93:
@@ -185,9 +208,14 @@ fn doc_parse_inline_spans(text: string) -> vector[InlineSpan]:
                 if close_p < n:
                     label := substring(text, i + 1, close_b - (i + 1))
                     url := substring(text, close_b + 2, close_p - (close_b + 2))
-                    strbuf_push(sb, label)
-                    if url != "" and url != label and str_starts_with(url, "#") == 0:
-                        strbuf_push(sb, " (" + url + ")")
+                    if url != "" and str_starts_with(url, "#") == 0:
+                        if sb.len > 0:
+                            sp := InlineSpan(font=1, text=strbuf_finish(sb))
+                            list_push(spans, sp)
+                            strbuf_clear(sb)
+                        list_push(spans, InlineSpan(font=1, text=label, link_url=url))
+                    else:
+                        strbuf_push(sb, label)
                     i = close_p + 1
                     continue
 
@@ -308,6 +336,12 @@ fn doc_parse_cld_or_md(src: string) -> DocModel:
         // Explicit page break in .cld / .md
         if t == "===page===" or t == "<!-- pagebreak -->" or t == "\\pagebreak":
             list_push(doc.blocks, DocBlock(kind=12, rows=vector[string]()))
+            i = i + 1
+            continue
+
+        // Table of contents placeholder
+        if t == "[[TOC]]" or t == "[[toc]]" or t == "[TOC]":
+            list_push(doc.blocks, DocBlock(kind=14, rows=vector[string]()))
             i = i + 1
             continue
 

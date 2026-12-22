@@ -21,14 +21,22 @@ fn print_usage():
     put ""
     put "PAGE & TYPOGRAPHY:"
     put "      --page <size>        a4 | letter | legal (default: a4)"
+    put "      --landscape          Use landscape page orientation"
     put "      --margin <pt>        Page margin in points 18..144 (default: 54)"
     put "      --font-size <pt>     Base body font size 7..24 (default: 11)"
     put "      --title <text>       Override document title"
     put "      --author <text>      Override document author"
-    put "      --header <text>      Running header text"
-    put "      --footer <text>      Running footer text"
-    put "      --font <path.ttf>    Custom TrueType body font (.ttf)"
+    put "      --subject <text>     Set PDF /Subject metadata"
+    put "      --keywords <text>    Set PDF /Keywords metadata"
+    put "      --header <text>      Running header (supports [page]/[pages]/[title]/[author] in braces)"
+    put "      --footer <text>      Running footer (supports [page]/[pages]/[title]/[author] in braces)"
+    put "      --watermark <text>   Diagonal translucent watermark on every page"
+    put "      --toc                Generate clickable Table of Contents page"
+    put "      --font <path.ttf>    Custom TrueType body font (.ttf, full UTF-8)"
     put "      --font-bold <ttf>    Custom TrueType bold font (.ttf)"
+    put "      --font-italic <ttf>  Custom TrueType italic font (.ttf)"
+    put "      --font-mono <ttf>    Custom TrueType monospace font (.ttf)"
+    put "      --no-compress        Disable FlateDecode stream compression"
     put "      --no-page-numbers    Disable 'Page X of Y' footer"
     put ""
     put "OUTPUT:"
@@ -57,7 +65,7 @@ fn convert_one_file(in_path: string, out_path: string, o: PdfOptions, &ok_cnt: i
     ext := p_lower_ext(in_path)
     mut dm := DocModel()
     if o.format == "html" or (o.format == "auto" and (ext == ".html" or ext == ".htm")):
-        dm = html_parse_with_css(src)
+        dm = html_parse_with_css_dir(src, p_dirname(in_path))
     elif o.format == "tex" or (o.format == "auto" and ext == ".tex"):
         dm = tex_parse_document(src)
     else:

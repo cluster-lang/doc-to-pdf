@@ -3,6 +3,32 @@
 import src.img_embed
 import src.pdf_writer
 
+fn ttf_utf8_next(s: string, &pos: int) -> int:
+    n := len(s)
+    if pos >= n:
+        return 0
+    b0 := byte_at(s, pos)
+    if b0 < 128:
+        pos = pos + 1
+        return b0
+    if (b0 & 224) == 192 and pos + 1 < n:
+        b1 := byte_at(s, pos + 1) & 63
+        pos = pos + 2
+        return ((b0 & 31) << 6) | b1
+    if (b0 & 240) == 224 and pos + 2 < n:
+        b1 := byte_at(s, pos + 1) & 63
+        b2 := byte_at(s, pos + 2) & 63
+        pos = pos + 3
+        return ((b0 & 15) << 12) | (b1 << 6) | b2
+    if (b0 & 248) == 240 and pos + 3 < n:
+        b1 := byte_at(s, pos + 1) & 63
+        b2 := byte_at(s, pos + 2) & 63
+        b3 := byte_at(s, pos + 3) & 63
+        pos = pos + 4
+        return ((b0 & 7) << 18) | (b1 << 12) | (b2 << 6) | b3
+    pos = pos + 1
+    return 32
+
 fn ttf_s16be(s: string, o: int) -> int:
     u := img_u16be(s, o)
     if u >= 32768:
@@ -138,4 +164,59 @@ fn ttf_load_font(path: string, fallback_name: string) -> PdfTtfFont:
     f.bbox_y1 = y1
     f.widths = widths
     f.ttf_bytes = raw
+    f.cmap_off = cmap_off
+    f.hmtx_off = hmtx_off
+    f.num_hmetrics = num_hmetrics
+    f.upm = upm
+    f.used_cps = vector[int]()
+    f.used_gids = vector[int]()
+    f.used_widths = vector[int]()
     return f
+
+fn ttf_lookup_gid_and_width(&f: PdfTtfFont, cp: int, &out_w: int) -> int:
+    mut i := 0
+    while i < list_size(f.used_cps):
+        if f.used_cps[(i)] == cp:
+            out_w = f.used_widths[(i)]
+            return f.used_gids[(i)]
+        i = i + 1
+    gid := if f.cmap_off > 0: ttf_cmap_lookup(f.ttf_bytes, f.cmap_off, cp) else: 0
+    mut m_idx := gid
+    if m_idx >= f.num_hmetrics and f.num_hmetrics > 0:
+        m_idx = f.num_hmetrics - 1
+    mut adv := 550
+    if f.num_hmetrics > 0 and f.hmtx_off + m_idx * 4 + 2 <= len(f.ttf_bytes):
+        adv = (img_u16be(f.ttf_bytes, f.hmtx_off + m_idx * 4) * 1000) / f.upm
+    list_push(f.used_cps, cp)
+    list_push(f.used_gids, gid)
+    list_push(f.used_widths, adv)
+    out_w = adv
+    return gid
+
+fn ttf_encode_hex_utf8(&f: PdfTtfFont, text: string) -> string:
+    hex_chars := "0123456789ABCDEF"
+    n := len(text)
+    sb := strbuf_new(n * 4 + 4)
+    mut pos := 0
+    while pos < n:
+        cp := ttf_utf8_next(text, pos)
+        mut w := 550
+        gid := ttf_lookup_gid_and_width(f, cp, w)
+        strbuf_push_char(sb, byte_at(hex_chars, (gid >> 12) & 15))
+        strbuf_push_char(sb, byte_at(hex_chars, (gid >> 8) & 15))
+        strbuf_push_char(sb, byte_at(hex_chars, (gid >> 4) & 15))
+        strbuf_push_char(sb, byte_at(hex_chars, gid & 15))
+    out := strbuf_finish(sb)
+    strbuf_free(sb)
+    return out
+
+fn ttf_measure_utf8_pt_x10(&f: PdfTtfFont, size: int, text: string) -> int:
+    n := len(text)
+    mut pos := 0
+    mut em_sum := 0
+    while pos < n:
+        cp := ttf_utf8_next(text, pos)
+        mut w := 550
+        ttf_lookup_gid_and_width(f, cp, w)
+        em_sum = em_sum + w
+    return (em_sum * size) / 100

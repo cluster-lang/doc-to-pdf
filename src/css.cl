@@ -20,6 +20,8 @@ model CssStyle:
     font_italic: int := -1   // -1 = inherit, 0 = normal, 1 = italic
     font_mono: int := -1     // -1 = inherit, 0 = sans, 1 = mono
     text_align: int := -1    // -1 = inherit, 0 = left, 1 = center, 2 = right
+    text_transform: int := 0 // 0 = none, 1 = uppercase, 2 = lowercase
+    text_underline: int := 0 // 1 = underline
 
     pad_top: int := 0
     pad_right: int := 0
@@ -34,9 +36,14 @@ model CssStyle:
     border_w: int := 0       // in 1/10 pt (e.g. 10 = 1pt)
     border_left_w: int := 0
     border_bottom_w: int := 0
+    border_radius: int := 0
     bd_r: int := 200
     bd_g: int := 206
     bd_b: int := 216
+
+    line_height_x10: int := 0
+    display_flex: int := 0
+    width_pct: int := 0
 
     page_break_before: int := 0
     page_break_after: int := 0
@@ -49,6 +56,7 @@ model CssSheet:
     rules: vector[CssRule]
     page_size: string := ""
     page_margin: int := -1
+    page_landscape: int := 0
 
 fn css_new_style() -> CssStyle = CssStyle()
 
@@ -310,6 +318,20 @@ fn css_apply_decls(&st: CssStyle, decls: string, base_pt: int):
                             st.text_align = 2
                         else:
                             st.text_align = 0
+                    elif prop == "text-transform":
+                        lv := p_to_lower(val)
+                        if lv == "uppercase":
+                            st.text_transform = 1
+                        elif lv == "lowercase":
+                            st.text_transform = 2
+                        else:
+                            st.text_transform = 0
+                    elif prop == "text-decoration":
+                        lv := p_to_lower(val)
+                        if str_contains(lv, "underline") == 1:
+                            st.text_underline = 1
+                        else:
+                            st.text_underline = 0
                     elif prop == "padding":
                         mut pt := 0; mut pr := 0; mut pb := 0; mut pl := 0
                         css_apply_box_shorthand(val, base_pt, pt, pr, pb, pl)
@@ -346,6 +368,26 @@ fn css_apply_decls(&st: CssStyle, decls: string, base_pt: int):
                         mut bw := 0; mut br := st.bd_r; mut bg := st.bd_g; mut bb := st.bd_b
                         css_parse_border(val, bw, br, bg, bb)
                         st.border_bottom_w = bw; st.bd_r = br; st.bd_g = bg; st.bd_b = bb
+                    elif prop == "border-radius":
+                        st.border_radius = css_parse_length_pt(val, base_pt)
+                    elif prop == "line-height":
+                        lh := css_parse_length_pt(val, base_pt)
+                        if lh > 0:
+                            st.line_height_x10 = lh * 10
+                        else:
+                            ip := css_parse_int_prefix(val)
+                            if ip >= 1 and ip <= 4:
+                                st.line_height_x10 = ip * 10
+                    elif prop == "display":
+                        if p_to_lower(val) == "flex":
+                            st.display_flex = 1
+                        else:
+                            st.display_flex = 0
+                    elif prop == "width":
+                        if str_contains(val, "%") == 1:
+                            wp := css_parse_int_prefix(val)
+                            if wp > 0 and wp <= 100:
+                                st.width_pct = wp
                     elif prop == "page-break-before" or prop == "break-before":
                         lv := p_to_lower(val)
                         if lv == "always" or lv == "page":
@@ -426,6 +468,8 @@ fn css_parse_stylesheet(css_raw: string) -> CssSheet:
                                 sheet.page_size = "legal"
                             elif str_contains(vp, "a4") == 1:
                                 sheet.page_size = "a4"
+                            if str_contains(vp, "landscape") == 1:
+                                sheet.page_landscape = 1
                         elif kp == "margin":
                             mg := css_parse_length_pt(vp, 11)
                             if mg >= 12 and mg <= 144:
@@ -496,6 +540,8 @@ fn css_inherit_style(parent: CssStyle) -> CssStyle:
     st.font_italic = parent.font_italic
     st.font_mono = parent.font_mono
     st.text_align = parent.text_align
+    st.text_transform = parent.text_transform
+    st.text_underline = parent.text_underline
     return st
 
 fn css_resolve_style(sheet: CssSheet, parent: CssStyle, tag: string, class_attr: string, id_attr: string, inline_style: string, base_pt: int) -> CssStyle:

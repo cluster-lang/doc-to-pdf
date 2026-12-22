@@ -135,6 +135,13 @@ fn tex_convert_inline(s: string) -> string:
                 strbuf_push(sb, u)
                 i = nxt
                 continue
+            if cmd == "textcolor":
+                _c_arg := tex_read_braced(s, k, nxt)
+                mut nxt2 := nxt
+                t_arg := tex_read_braced(s, nxt, nxt2)
+                strbuf_push(sb, tex_convert_inline(t_arg))
+                i = nxt2
+                continue
             if cmd == "textsc" or cmd == "underline" or cmd == "textrm" or cmd == "textsf" or cmd == "text":
                 arg := tex_read_braced(s, k, nxt)
                 strbuf_push(sb, tex_convert_inline(arg))
@@ -366,6 +373,11 @@ fn tex_parse_document(raw_src: string) -> DocModel:
             if cmd == "newpage" or cmd == "clearpage" or cmd == "pagebreak":
                 tex_flush_para(psb, blocks, in_center)
                 list_push(blocks, DocBlock(kind=12, rows=vector[string]()))
+                i = k
+                continue
+            if cmd == "tableofcontents":
+                tex_flush_para(psb, blocks, in_center)
+                list_push(blocks, DocBlock(kind=14, rows=vector[string]()))
                 i = k
                 continue
             if cmd == "hrule":

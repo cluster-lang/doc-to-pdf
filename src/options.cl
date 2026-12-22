@@ -16,6 +16,14 @@ model PdfOptions:
     footer: string := ""
     font_path: string := ""
     font_bold_path: string := ""
+    font_italic_path: string := ""
+    font_mono_path: string := ""
+    landscape: int := 0
+    watermark: string := ""
+    subject: string := ""
+    keywords: string := ""
+    toc: int := 0
+    compress: int := 1
     page_numbers: int := 1
     force: int := 0
     json: int := 0
@@ -135,6 +143,42 @@ fn opt_parse_args(&o: PdfOptions) -> int:
                 return 2
             i = i + 1
             o.font_bold_path = sys_arg(i)
+        elif a == "--font-italic":
+            if i + 1 >= argc:
+                put "Error: missing value for --font-italic"
+                return 2
+            i = i + 1
+            o.font_italic_path = sys_arg(i)
+        elif a == "--font-mono":
+            if i + 1 >= argc:
+                put "Error: missing value for --font-mono"
+                return 2
+            i = i + 1
+            o.font_mono_path = sys_arg(i)
+        elif a == "--landscape":
+            o.landscape = 1
+        elif a == "--watermark":
+            if i + 1 >= argc:
+                put "Error: missing value for --watermark"
+                return 2
+            i = i + 1
+            o.watermark = sys_arg(i)
+        elif a == "--subject":
+            if i + 1 >= argc:
+                put "Error: missing value for --subject"
+                return 2
+            i = i + 1
+            o.subject = sys_arg(i)
+        elif a == "--keywords":
+            if i + 1 >= argc:
+                put "Error: missing value for --keywords"
+                return 2
+            i = i + 1
+            o.keywords = sys_arg(i)
+        elif a == "--toc":
+            o.toc = 1
+        elif a == "--no-compress":
+            o.compress = 0
         elif a == "--no-page-numbers":
             o.page_numbers = 0
         elif a == "-f" or a == "--force":

@@ -72,9 +72,44 @@ pdftotext "$TMP/resume.pdf" "$TMP/resume.txt"
 grep -q "Lead Compiler" "$TMP/resume.txt"
 grep -q "Cluster Language Project" "$TMP/resume.txt"
 
-echo "7) Test --clil binary parity"
-OUT_JSON="$("$BIN_CLIL" "$ROOT/examples/sample.cld" -o "$TMP/sample_clil.pdf" -f --json)"
+echo "7) Test JSON report + --static-rt zero libcluster_rt.so dependency"
+OUT_JSON="$("$BIN_LLVM" "$ROOT/examples/sample.cld" -o "$TMP/sample_json.pdf" -f --json)"
 echo "$OUT_JSON" | grep -q '"converted":1'
-pdfinfo "$TMP/sample_clil.pdf" | grep -q "PDF version:.*1.4"
+pdfinfo "$TMP/sample_json.pdf" | grep -q "PDF version:.*1.4"
+if ldd "$BIN_LLVM" | grep -q "libcluster_rt"; then
+    echo "FAIL: expected --static-rt binary without libcluster_rt.so"
+    exit 1
+fi
+
+echo "8) Test RGBA /SMask + PLTE PNG, --landscape, --watermark, --toc, metadata, CSS & LaTeX"
+python3 - "$TMP" << 'PYEOF'
+import sys, struct, zlib
+tmp = sys.argv[1]
+w, h = 8, 8
+def chunk(tag, data):
+    return struct.pack(">I", len(data)) + tag + data + struct.pack(">I", zlib.crc32(tag + data) & 0xffffffff)
+raw = b"".join(b"\x00" + b"".join(bytes([255, 0, 0, 0 if (x<4 and y<4) else 128]) for x in range(w)) for y in range(h))
+open(tmp + "/rgba.png", "wb").write(b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", struct.pack(">IIBBBBB", w, h, 8, 6, 0, 0, 0)) + chunk(b"IDAT", zlib.compress(raw)) + chunk(b"IEND", b""))
+raw3 = b"".join(b"\x00" + b"".join(bytes([0 if x<4 else 1]) for x in range(w)) for y in range(h))
+open(tmp + "/plte.png", "wb").write(b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", struct.pack(">IIBBBBB", w, h, 8, 3, 0, 0, 0)) + chunk(b"PLTE", b"\x00\x78\xff\xff\xc8\x00") + chunk(b"tRNS", b"\x40\xff") + chunk(b"IDAT", zlib.compress(raw3)) + chunk(b"IEND", b""))
+open(tmp + "/p3.html", "w").write("""<html><head><title>Phase 3</title></head><body>
+<h1 style="text-transform: uppercase; text-decoration: underline;">Heading One</h1>
+<p>Body with <img src="rgba.png" width="24"> and <img src="plte.png" width="24">.</p>
+</body></html>""")
+open(tmp + "/p3.tex", "w").write(r"""\documentclass{article}
+\begin{document}
+\section{Tex Test}
+Hello \textcolor{blue}{ColoredText}!
+\end{document}""")
+PYEOF
+"$BIN_LLVM" "$TMP/p3.html" -o "$TMP/p3.pdf" --landscape --watermark "CONFIDENTIAL" --toc --subject "Specs" --keywords "pdf,cluster" --header "{title} | {page}/{pages}" -f --quiet
+pdfinfo "$TMP/p3.pdf" | grep -q "842 x 595 pts (A4)"
+pdfinfo "$TMP/p3.pdf" | grep -q "Subject:.*Specs"
+pdfimages -list "$TMP/p3.pdf" | grep -q "smask"
+pdftotext "$TMP/p3.pdf" - | grep -q "HEADING ONE"
+pdftotext "$TMP/p3.pdf" - | grep -q "Table of Contents"
+pdftotext "$TMP/p3.pdf" - | grep -q "Phase 3 | 1/2"
+"$BIN_LLVM" "$TMP/p3.tex" -o "$TMP/p3_tex.pdf" -f --quiet
+pdftotext "$TMP/p3_tex.pdf" - | grep -q "ColoredText"
 
 echo "ALL TESTS PASSED (pages in stress test: $PAGES)"

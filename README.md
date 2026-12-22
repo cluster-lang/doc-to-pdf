@@ -103,14 +103,19 @@ See [examples/sample.cld](examples/sample.cld) → [examples/sample.pdf](example
 | `-o, --output <path>` | Output `.pdf` file or folder | Next to input |
 | `--format <fmt>` | `auto \| cld \| md \| html \| tex \| txt` | `auto` |
 | `--page <size>` | `a4 \| letter \| legal` | `a4` |
+| `--landscape` | Use landscape page orientation | Off |
 | `--margin <pt>` | Page margin in points (`18..144`) | `54` |
 | `--font-size <pt>` | Base body font size (`7..24`) | `11` |
 | `--font <path.ttf>` | Custom TrueType body font (`.ttf`) | Built-in Helvetica |
 | `--font-bold <path.ttf>` | Custom TrueType bold font (`.ttf`) | Built-in Bold |
 | `--title <text>` | Override PDF title & banner | From document |
 | `--author <text>` | Override PDF author | From document |
-| `--header <text>` | Running header text | Document title |
-| `--footer <text>` | Running footer text | None |
+| `--subject <text>` | Set PDF `/Subject` metadata | None |
+| `--keywords <text>` | Set PDF `/Keywords` metadata | None |
+| `--header <text>` | Running header (supports `{page}`, `{pages}`, `{title}`, `{author}`) | Document title |
+| `--footer <text>` | Running footer (supports `{page}`, `{pages}`, `{title}`, `{author}`) | None |
+| `--watermark <text>` | Diagonal translucent watermark across every page | None |
+| `--toc` | Generate clickable Table of Contents page | Off |
 | `--no-page-numbers` | Hide `Page X of Y` footer | Enabled |
 | `-f, --force` | Overwrite existing `.pdf` files | Skip existing |
 | `-j, --json` | Print JSON summary report | Off |
